@@ -20,7 +20,7 @@ Two printed parts, both parametric CadQuery:
 | `_assembly_case.stl` | Case placed on the hairband fin, used for the assembly check and render. |
 | `render.py` | Previews and wall-thickness check. Needs trimesh + matplotlib. |
 
-To rebuild, use `~/snrgy-ereader-cad/.venv/bin/python` (CadQuery 2.8):
+To rebuild, use `~/AI-Assisted Projects/SNRGY/New Products/E-Reader CAD/snrgy-ereader-cad/.venv/bin/python` (CadQuery 2.8):
 ```
 case.py        # prints dims, screw length, interference vs board dummy
 hairband.py    # prints band dims + assembly check (case on fin)
